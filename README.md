@@ -45,8 +45,7 @@ the [CLI reference](docs/cli-reference.md) for command options, and the
 
 ## Reproducibility data
 
-- [Companion archive for 1,024 assembly ensembles](https://github.com/ESOSK/QOTAIR/releases/download/v0.3.0/qotair-reproduction-assembly-1024.zip), with the model inputs, retained histories and replay scripts for the revised paper.
-- [Earlier 603-ensemble archive on Zenodo](https://doi.org/10.5281/zenodo.24074782).
+The [companion archive for 1,024 assembly ensembles](https://github.com/ESOSK/QOTAIR/releases/download/v1.0/qotair-reproduction-assembly-1024.zip) contains the model inputs, retained histories and replay scripts for the revised paper.
 
 ## License
 
