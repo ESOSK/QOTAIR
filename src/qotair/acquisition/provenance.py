@@ -35,7 +35,7 @@ class RunSource:
     nuclear_data: str = ""
     settings: str = ""
     seed: int | None = None
-    software: str = "qotair-0.3.0"
+    software: str = "qotair-1.0.0"
     openmc: str = "0.15.3"
     geometry_sha256: str = ""
     materials_sha256: str = ""
@@ -51,7 +51,7 @@ class RunSource:
         nuclear_data: str | Path = "",
         settings: Mapping[str, Any] | str = "",
         seed: int | None = None,
-        software: str = "qotair-0.3.0",
+        software: str = "qotair-1.0.0",
         openmc: str = "0.15.3",
     ) -> "RunSource":
         settings_text = settings if isinstance(settings, str) else json.dumps(settings, sort_keys=True)

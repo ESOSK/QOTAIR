@@ -4,7 +4,7 @@ The stable Python API is exposed from :mod:`qotair.api`; the command line
 interface is a reproducible front end over the same functions.
 """
 
-__version__ = "0.3.0"
+__version__ = "1.0.0"
 
 from .api import (
     API_VERSION,

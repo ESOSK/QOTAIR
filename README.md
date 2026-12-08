@@ -7,7 +7,7 @@ each query. The same histories can be reused for queries over those operands.
 ## Installation
 
 ```sh
-git clone --branch v0.3.0 https://github.com/ESOSK/QOTAIR.git
+git clone --branch v1.0 https://github.com/ESOSK/QOTAIR.git
 cd QOTAIR
 python -m pip install .
 ```
@@ -42,6 +42,11 @@ interval.
 See the [reproduction guide](docs/reproducibility.md) for the input format,
 the [CLI reference](docs/cli-reference.md) for command options, and the
 [Python API](docs/api-reference.md) for use from Python.
+
+## Reproducibility data
+
+- [Companion archive for 1,024 assembly ensembles](https://github.com/ESOSK/QOTAIR/releases/download/v0.3.0/qotair-reproduction-assembly-1024.zip), with the model inputs, retained histories and replay scripts for the revised paper.
+- [Earlier 603-ensemble archive on Zenodo](https://doi.org/10.5281/zenodo.24074782).
 
 ## License
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qotair"
-version = "0.3.0"
+version = "1.0.0"
 description = "Query-driven OpenMC tally acquisition, inference, and refusal"
 readme = "README.md"
 license = "MIT"
